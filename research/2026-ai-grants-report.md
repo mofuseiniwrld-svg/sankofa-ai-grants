@@ -6,8 +6,32 @@ title: "2026 AI Grants & Funding Opportunities — Research Report"
 # 2026 AI Grants & Funding Opportunities
 
 **Prepared for:** Fuseini Mohammed (Ghana)  
-**Date:** April 6, 2026  
+**Date:** April 6, 2026 (updated April 6, 2026 — weekly scan)
 **Goal:** Identify open grants to fund AI projects, SureThing subscription, and real-world execution
+
+---
+
+## 🆕 NEW This Week (April 6 Scan)
+
+### ⚡ Mila AI Policy Fellowship 2026 — URGENT
+- **Deadline:** **April 16, 2026** (10 days!)
+- **Amount:** Fully paid — 15hrs/week × 24 weeks (Sept–Feb), travel covered
+- **Focus:** AI governance, policy, and inclusion — original policy research proposal
+- **Eligibility:** International applicants globally ✅ | Graduate degree + 3yr experience required
+- **Portal:** [mila.awardsplatform.com](https://mila.awardsplatform.com/)
+- **Info session:** April 8, 2026 10am–11am (virtual)
+- **Application:** CV + 1,000-word project proposal + writing sample + 1 reference
+- **Status:** 🔴 URGENT — apply within 10 days
+
+### 🌍 African Union Innovating Education in Africa (IEA) 2026
+- **Deadline:** April 30, 2026 (24 days)
+- **Amount:** Up to **$50,000** per winner | 3 winners from 50 shortlisted
+- **Focus:** AI-enabled education, TVET, AI ethics/governance, robotics, skills development
+- **Eligibility:** African Union member state citizens with registered organizations ✅ (Ghana ✅)
+- **Portal:** [au.int/en/announcements](https://au.int/en/announcements/20260331/call-submissions-innovating-education-africa-2026)
+- **Application:** Online — 100-word problem statement + 500-word innovation description + impact report
+- **Timeline:** Eligibility screening May 1–8 → Technical review May 8–20 → Virtual pitch May → Final pitch June
+- **Status:** 🟡 OPEN — strong Ghana fit
 
 ---
 
