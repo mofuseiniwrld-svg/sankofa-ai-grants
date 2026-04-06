@@ -1,40 +1,29 @@
 # 🚀 SankofaAI - Grant Applications & Projects
 
-> AI-powered multilingual platform for health, agriculture, and civic engagement in Ghana and West Africa.
+> AI-powered multilingual platform for health, agriculture, civic engagement, and energy in Ghana and West Africa.
 
-## 📋 Grant Applications
+## 📊 [Grant Application Tracker](TRACKER.md) ← Start Here
 
-| Grant | Amount | Status | Deadline |
-|-------|--------|--------|----------|
-| [AI Grant (aigrant.com)](applications/ai-grant-250k-seed.md) | $250K | 📝 Draft Ready | Rolling |
-| [Google.org Impact Challenge](applications/google-impact-challenge-3m.md) | Up to $3M | 📝 Draft Ready | Check cycle |
+**9 applications drafted** | **$16M+ in total funding targeted** | **5 deadlines in next 60 days**
 
-## 📊 Research
+## Quick Links
 
-- [2026 AI Grants Report](research/2026-ai-grants-report.md) — Comprehensive database of 13+ funding opportunities
+| Resource | Link |
+|----------|------|
+| 📊 Master Tracker | [TRACKER.md](TRACKER.md) |
+| 📋 All Applications | [applications/](applications/) |
+| 🔬 Grant Research | [research/](research/) |
+| 🛠️ Generator Tools | [tools/](tools/) |
 
-## 🛠️ Tools
+## Deadline Urgency
 
-- [Grant Application Generator](tools/grant_application_generator.py) — AI-powered proposal writer using proven proposal strategist methodology
-
-## 🎯 Project Concepts
-
-### SankofaAI Health & Agriculture Platform
-Multilingual AI advisory (Twi, Dagbani, Hausa) for rural Ghana via SMS/WhatsApp.
-
-### Veritas Africa Anti-Disinformation
-AI-powered civic engagement and fact-checking in local West African languages.
-
-## 📅 Key Deadlines
-- **Grants.gov AI Program:** May 27, 2026
-- **NSF AI-Ready America:** July 16, 2026
-- **NSF Science of Learning:** August 5, 2026
-- **IDRC AI4D:** Monitoring for next call
-
-## Built With
-- SureThing AI Agent Platform
-- Agency-Agents proposal methodology
-- Python + LLM-powered generation
+🔴 **April 21** — DOE SBIR Phase II
+🟡 **May 11** — State Dept FAIIA ($4M)
+🟡 **May 15** — THRIVE Global Impact Challenge
+🟡 **May 27** — Grants.gov #361604 ($8.5M)
+🟢 **Sept 5** — HHS/NIH SBIR Phase I ($305K)
+🔵 **Rolling** — Google Startups Africa, Google Cloud Credits
 
 ---
 *Fuseini Mohammed | Ghana | mofuseini.wrld@gmail.com*
+*GitHub: [@mofuseiniwrld-svg](https://github.com/mofuseiniwrld-svg)*
