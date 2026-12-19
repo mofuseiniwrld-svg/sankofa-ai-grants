@@ -1,29 +1,22 @@
-# 🚀 SankofaAI - Grant Applications & Projects
+# Sankofa AI: grant research and application drafts
 
-> AI-powered multilingual platform for health, agriculture, civic engagement, and energy in Ghana and West Africa.
+A working folder, not a product. This repo holds the research and the drafted applications behind Sankofa AI, a proposed multilingual AI platform for health, agriculture, civic engagement and energy work in Ghana and West Africa.
 
-## 📊 [Grant Application Tracker](TRACKER.md) ← Start Here
+## What is in here
 
-**9 applications drafted** | **$16M+ in total funding targeted** | **5 deadlines in next 60 days**
+- `TRACKER.md`: the list of applications with each one's status.
+- `applications/`: the drafted applications, one folder per programme.
+- `research/`: funder research, eligibility notes and deadlines.
+- `tools/`: the small generators used to draft and format applications.
 
-## Quick Links
+## State
 
-| Resource | Link |
-|----------|------|
-| 📊 Master Tracker | [TRACKER.md](TRACKER.md) |
-| 📋 All Applications | [applications/](applications/) |
-| 🔬 Grant Research | [research/](research/) |
-| 🛠️ Generator Tools | [tools/](tools/) |
+Drafts only. Nothing in this repo has been submitted, awarded or funded, and no money has been received. Some deadlines recorded in the tracker have passed; each entry records what was known when it was written, so check the funder's own page before relying on any date. The platform described in the applications does not yet exist as software.
 
-## Deadline Urgency
+## Why it is public
 
-🔴 **April 21** — DOE SBIR Phase II
-🟡 **May 11** — State Dept FAIIA ($4M)
-🟡 **May 15** — THRIVE Global Impact Challenge
-🟡 **May 27** — Grants.gov #361604 ($8.5M)
-🟢 **Sept 5** — HHS/NIH SBIR Phase I ($305K)
-🔵 **Rolling** — Google Startups Africa, Google Cloud Credits
+It is a record of the work itself: the research, the writing and the reasoning, kept where it can be checked instead of described in a message.
 
----
-*Fuseini Mohammed | Ghana | mofuseini.wrld@gmail.com*
-*GitHub: [@mofuseiniwrld-svg](https://github.com/mofuseiniwrld-svg)*
+## License
+
+MIT.
